@@ -1,0 +1,3241 @@
+[
+  {
+    "city": "Ballabgarh",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 53.0,
+      "NH3": 3.0,
+      "NO2": 20.0,
+      "OZONE": 23.0,
+      "PM10": 250.0,
+      "PM2.5": 258.0,
+      "SO2": 10.0
+    }
+  },
+  {
+    "city": "Faridabad",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 48.3,
+      "NH3": 10.5,
+      "NO2": 28.0,
+      "OZONE": 16.0,
+      "PM10": 197.5,
+      "PM2.5": 232.5,
+      "SO2": 8.5
+    }
+  },
+  {
+    "city": "Panchgaon",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 7.0,
+      "NH3": 7.0,
+      "NO2": 15.0,
+      "OZONE": 68.0,
+      "PM10": 137.0,
+      "PM2.5": 231.0,
+      "SO2": 14.0
+    }
+  },
+  {
+    "city": "Khora",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 12.0,
+      "NH3": 16.0,
+      "NO2": 58.0,
+      "OZONE": 189.0,
+      "PM10": 261.0,
+      "PM2.5": 231.0,
+      "SO2": 11.0
+    }
+  },
+  {
+    "city": "Dharuhera",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 83.0,
+      "NH3": 19.0,
+      "NO2": 38.0,
+      "OZONE": 51.0,
+      "PM10": 137.0,
+      "PM2.5": 198.0,
+      "SO2": 11.0
+    }
+  },
+  {
+    "city": "Bathinda",
+    "state": "Punjab",
+    "pollutants": {
+      "CO": 68.0,
+      "NO2": 14.0,
+      "PM10": 129.0,
+      "PM2.5": 195.0,
+      "SO2": 16.0
+    }
+  },
+  {
+    "city": "Manesar",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 8.0,
+      "NH3": 13.0,
+      "NO2": 34.0,
+      "OZONE": 32.0,
+      "PM10": 124.0,
+      "PM2.5": 190.0,
+      "SO2": 6.0
+    }
+  },
+  {
+    "city": "Greater Noida",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 32.0,
+      "NH3": 11.5,
+      "NO2": 52.0,
+      "OZONE": 133.0,
+      "PM10": 269.5,
+      "PM2.5": 184.5,
+      "SO2": 15.5
+    }
+  },
+  {
+    "city": "Noida",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 21.0,
+      "NH3": 20.3,
+      "NO2": 57.8,
+      "OZONE": 125.8,
+      "PM10": 224.8,
+      "PM2.5": 182.0,
+      "SO2": 9.3
+    }
+  },
+  {
+    "city": "Bhiwani",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 12.0,
+      "NH3": 9.0,
+      "NO2": 15.0,
+      "OZONE": 14.0,
+      "PM10": 127.0,
+      "PM2.5": 181.0,
+      "SO2": 9.0
+    }
+  },
+  {
+    "city": "Kaithal",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 47.0,
+      "NH3": 6.0,
+      "NO2": 31.0,
+      "OZONE": 24.0,
+      "PM10": 144.0,
+      "PM2.5": 172.0,
+      "SO2": 78.0
+    }
+  },
+  {
+    "city": "Panipat",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 40.0,
+      "NH3": 2.0,
+      "NO2": 31.0,
+      "OZONE": 30.0,
+      "PM10": 214.0,
+      "PM2.5": 168.0,
+      "SO2": 19.0
+    }
+  },
+  {
+    "city": "Baghpat",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 37.0,
+      "NH3": 7.0,
+      "NO2": 71.0,
+      "OZONE": 138.0,
+      "PM10": 184.0,
+      "PM2.5": 159.0,
+      "SO2": 40.0
+    }
+  },
+  {
+    "city": "Rupnagar",
+    "state": "Punjab",
+    "pollutants": {
+      "CO": 42.0,
+      "NO2": 27.0,
+      "PM10": 123.0,
+      "PM2.5": 157.0,
+      "SO2": 15.0
+    }
+  },
+  {
+    "city": "Talcher",
+    "state": "Odisha",
+    "pollutants": {
+      "CO": 102.0,
+      "NH3": 6.0,
+      "NO2": 25.0,
+      "OZONE": 13.0,
+      "PM10": 120.0,
+      "PM2.5": 156.0,
+      "SO2": 41.0
+    }
+  },
+  {
+    "city": "Charkhi Dadri",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 12.0,
+      "NH3": 6.0,
+      "NO2": 15.0,
+      "OZONE": 33.0,
+      "PM10": 107.0,
+      "PM2.5": 156.0,
+      "SO2": 10.0
+    }
+  },
+  {
+    "city": "Jind",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 49.0,
+      "NH3": 5.0,
+      "NO2": 29.0,
+      "OZONE": 40.0,
+      "PM10": 104.0,
+      "PM2.5": 155.0,
+      "SO2": 7.0
+    }
+  },
+  {
+    "city": "Karnal",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 14.0,
+      "NH3": 6.0,
+      "NO2": 6.0,
+      "OZONE": 40.0,
+      "PM10": 110.0,
+      "PM2.5": 151.0,
+      "SO2": 13.0
+    }
+  },
+  {
+    "city": "Delhi",
+    "state": "Delhi",
+    "pollutants": {
+      "CO": 34.7,
+      "NH3": 9.5,
+      "NO2": 50.5,
+      "OZONE": 51.2,
+      "PM10": 183.2,
+      "PM2.5": 147.8,
+      "SO2": 19.1
+    }
+  },
+  {
+    "city": "Byrnihat",
+    "state": "Assam",
+    "pollutants": {
+      "CO": 37.5,
+      "NH3": 4.0,
+      "NO2": 4.5,
+      "OZONE": 45.0,
+      "PM10": 110.0,
+      "PM2.5": 144.5,
+      "SO2": 31.0
+    }
+  },
+  {
+    "city": "Ghaziabad",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 37.6,
+      "NH3": 9.2,
+      "NO2": 39.5,
+      "OZONE": 98.4,
+      "PM10": 180.8,
+      "PM2.5": 143.2,
+      "SO2": 20.8
+    }
+  },
+  {
+    "city": "Bileipada",
+    "state": "Odisha",
+    "pollutants": {
+      "CO": 33.0,
+      "NH3": 5.0,
+      "NO2": 15.0,
+      "OZONE": 15.0,
+      "PM10": 89.0,
+      "PM2.5": 140.0,
+      "SO2": 14.0
+    }
+  },
+  {
+    "city": "Bhiwadi",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 34.0,
+      "NH3": 9.5,
+      "NO2": 31.5,
+      "OZONE": 46.0,
+      "PM10": 121.0,
+      "PM2.5": 131.0,
+      "SO2": 15.5
+    }
+  },
+  {
+    "city": "Gurugram",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 38.2,
+      "NH3": 8.0,
+      "NO2": 15.3,
+      "OZONE": 52.5,
+      "PM10": 175.3,
+      "PM2.5": 124.3,
+      "SO2": 10.5
+    }
+  },
+  {
+    "city": "Vatva",
+    "state": "Gujarat",
+    "pollutants": {
+      "CO": 12.0,
+      "NH3": 2.0,
+      "NO2": 22.0,
+      "OZONE": 24.0,
+      "PM10": 115.0,
+      "PM2.5": 123.0,
+      "SO2": 29.0
+    }
+  },
+  {
+    "city": "Hapur",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 62.0,
+      "NH3": 15.0,
+      "NO2": 16.0,
+      "OZONE": 64.0,
+      "PM10": 186.0,
+      "PM2.5": 123.0,
+      "SO2": 41.0
+    }
+  },
+  {
+    "city": "Banswara",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 14.0,
+      "NO2": 25.0,
+      "OZONE": 50.0,
+      "PM10": 136.0,
+      "PM2.5": 123.0,
+      "SO2": 9.0
+    }
+  },
+  {
+    "city": "Angul",
+    "state": "Odisha",
+    "pollutants": {
+      "CO": 59.0,
+      "NH3": 3.0,
+      "NO2": 19.0,
+      "OZONE": 121.0,
+      "PM10": 140.0,
+      "PM2.5": 123.0,
+      "SO2": 16.0
+    }
+  },
+  {
+    "city": "Gaya",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 35.0,
+      "NH3": 2.5,
+      "NO2": 13.7,
+      "OZONE": 55.7,
+      "PM10": 103.5,
+      "PM2.5": 111.7,
+      "SO2": 24.0
+    }
+  },
+  {
+    "city": "Bhavnagar",
+    "state": "Gujarat",
+    "pollutants": {
+      "NH3": 3.0,
+      "NO2": 52.0,
+      "OZONE": 8.0,
+      "PM10": 88.0,
+      "PM2.5": 110.0,
+      "SO2": 6.0
+    }
+  },
+  {
+    "city": "Amritsar",
+    "state": "Punjab",
+    "pollutants": {
+      "CO": 10.0,
+      "NH3": 8.0,
+      "NO2": 20.0,
+      "OZONE": 48.0,
+      "PM10": 115.0,
+      "PM2.5": 110.0,
+      "SO2": 5.0
+    }
+  },
+  {
+    "city": "Gummidipoondi",
+    "state": "TamilNadu",
+    "pollutants": {
+      "NH3": 1.0,
+      "NO2": 23.0,
+      "PM10": 90.0,
+      "PM2.5": 108.0,
+      "SO2": 29.0
+    }
+  },
+  {
+    "city": "Bahadurgarh",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 48.0,
+      "NH3": 13.0,
+      "NO2": 13.0,
+      "OZONE": 25.0,
+      "PM10": 110.0,
+      "PM2.5": 108.0,
+      "SO2": 6.0
+    }
+  },
+  {
+    "city": "Muzaffarnagar",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 28.0,
+      "NH3": 3.0,
+      "NO2": 36.0,
+      "OZONE": 181.0,
+      "PM10": 129.0,
+      "PM2.5": 106.0,
+      "SO2": 38.0
+    }
+  },
+  {
+    "city": "Ambala",
+    "state": "Haryana",
+    "pollutants": {
+      "NH3": 7.0,
+      "NO2": 30.0,
+      "OZONE": 32.0,
+      "PM10": 102.0,
+      "PM2.5": 103.0,
+      "SO2": 22.0
+    }
+  },
+  {
+    "city": "Meerut",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 46.0,
+      "NH3": 7.3,
+      "NO2": 34.0,
+      "OZONE": 195.7,
+      "PM10": 135.3,
+      "PM2.5": 95.3,
+      "SO2": 19.3
+    }
+  },
+  {
+    "city": "Vapi",
+    "state": "Gujarat",
+    "pollutants": {
+      "NH3": 4.0,
+      "NO2": 18.0,
+      "OZONE": 24.0,
+      "PM10": 94.0,
+      "PM2.5": 95.0,
+      "SO2": 16.0
+    }
+  },
+  {
+    "city": "Satara",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 16.0,
+      "NH3": 2.0,
+      "NO2": 15.0,
+      "OZONE": 47.0,
+      "PM10": 78.0,
+      "PM2.5": 94.0,
+      "SO2": 2.0
+    }
+  },
+  {
+    "city": "Mahad",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 40.0,
+      "NH3": 5.0,
+      "NO2": 26.0,
+      "OZONE": 59.0,
+      "PM10": 90.0,
+      "PM2.5": 94.0,
+      "SO2": 21.0
+    }
+  },
+  {
+    "city": "Kishanganj",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 14.0,
+      "NH3": 3.0,
+      "NO2": 8.0,
+      "OZONE": 33.0,
+      "PM10": 80.0,
+      "PM2.5": 94.0,
+      "SO2": 8.0
+    }
+  },
+  {
+    "city": "Hajipur",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 17.0,
+      "NH3": 18.0,
+      "NO2": 11.0,
+      "OZONE": 115.0,
+      "PM10": 85.0,
+      "PM2.5": 94.0,
+      "SO2": 7.0
+    }
+  },
+  {
+    "city": "Rohtak",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 31.0,
+      "NO2": 8.0,
+      "OZONE": 44.0,
+      "PM10": 120.0,
+      "PM2.5": 89.0,
+      "SO2": 8.0
+    }
+  },
+  {
+    "city": "Narnaul",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 43.0,
+      "NH3": 5.0,
+      "NO2": 23.0,
+      "OZONE": 42.0,
+      "PM10": 83.0,
+      "PM2.5": 89.0,
+      "SO2": 6.0
+    }
+  },
+  {
+    "city": "Singrauli",
+    "state": "Madhya Pradesh",
+    "pollutants": {
+      "CO": 17.0,
+      "NH3": 3.0,
+      "OZONE": 22.0,
+      "PM10": 151.0,
+      "PM2.5": 88.0,
+      "SO2": 57.0
+    }
+  },
+  {
+    "city": "Pithampur",
+    "state": "Madhya Pradesh",
+    "pollutants": {
+      "CO": 16.0,
+      "OZONE": 112.0,
+      "PM10": 140.0,
+      "PM2.5": 87.0
+    }
+  },
+  {
+    "city": "Udaipur",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 23.0,
+      "NH3": 6.0,
+      "NO2": 16.0,
+      "OZONE": 48.0,
+      "PM10": 128.0,
+      "PM2.5": 85.0,
+      "SO2": 8.0
+    }
+  },
+  {
+    "city": "Sirsa",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 80.0,
+      "NH3": 13.0,
+      "NO2": 18.0,
+      "OZONE": 69.0,
+      "PM10": 103.0,
+      "PM2.5": 84.0,
+      "SO2": 11.0
+    }
+  },
+  {
+    "city": "Pali",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 19.0,
+      "NH3": 1.0,
+      "NO2": 14.0,
+      "OZONE": 51.0,
+      "PM10": 122.0,
+      "PM2.5": 83.0,
+      "SO2": 8.0
+    }
+  },
+  {
+    "city": "Mandideep",
+    "state": "Madhya Pradesh",
+    "pollutants": {
+      "CO": 16.0,
+      "NH3": 6.0,
+      "NO2": 70.0,
+      "OZONE": 60.0,
+      "PM10": 77.0,
+      "PM2.5": 83.0,
+      "SO2": 22.0
+    }
+  },
+  {
+    "city": "Bulandshahr",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 29.0,
+      "NH3": 15.0,
+      "NO2": 42.0,
+      "OZONE": 65.0,
+      "PM10": 145.0,
+      "PM2.5": 83.0,
+      "SO2": 15.0
+    }
+  },
+  {
+    "city": "Muzaffarpur",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 26.3,
+      "NH3": 8.0,
+      "NO2": 9.3,
+      "OZONE": 75.3,
+      "PM10": 94.5,
+      "PM2.5": 81.3,
+      "SO2": 7.0
+    }
+  },
+  {
+    "city": "Lucknow",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 29.7,
+      "NH3": 11.4,
+      "NO2": 29.3,
+      "OZONE": 98.7,
+      "PM10": 92.8,
+      "PM2.5": 80.7,
+      "SO2": 11.5
+    }
+  },
+  {
+    "city": "Kurukshetra",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 12.0,
+      "NH3": 6.0,
+      "NO2": 4.0,
+      "OZONE": 89.0,
+      "PM10": 108.0,
+      "PM2.5": 79.0,
+      "SO2": 11.0
+    }
+  },
+  {
+    "city": "Khanna",
+    "state": "Punjab",
+    "pollutants": {
+      "CO": 58.0,
+      "NH3": 7.0,
+      "NO2": 28.0,
+      "OZONE": 38.0,
+      "PM10": 105.0,
+      "PM2.5": 78.0,
+      "SO2": 16.0
+    }
+  },
+  {
+    "city": "Yamuna Nagar",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 44.0,
+      "NH3": 4.0,
+      "NO2": 16.0,
+      "OZONE": 73.0,
+      "PM10": 136.0,
+      "PM2.5": 77.0,
+      "SO2": 12.0
+    }
+  },
+  {
+    "city": "Rajgir",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 40.0,
+      "NH3": 3.0,
+      "NO2": 14.0,
+      "OZONE": 26.0,
+      "PM10": 70.0,
+      "PM2.5": 76.0,
+      "SO2": 3.0
+    }
+  },
+  {
+    "city": "Agartala",
+    "state": "Tripura",
+    "pollutants": {
+      "CO": 29.0,
+      "NH3": 5.0,
+      "NO2": 19.0,
+      "OZONE": 11.0,
+      "PM2.5": 76.0,
+      "SO2": 6.0
+    }
+  },
+  {
+    "city": "Nellore",
+    "state": "Andhra_Pradesh",
+    "pollutants": {
+      "CO": 35.0,
+      "NH3": 5.0,
+      "NO2": 25.0,
+      "OZONE": 38.0,
+      "PM10": 67.0,
+      "PM2.5": 75.0,
+      "SO2": 8.0
+    }
+  },
+  {
+    "city": "Sri Ganganagar",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 40.0,
+      "NH3": 5.0,
+      "NO2": 41.0,
+      "OZONE": 80.0,
+      "PM10": 168.0,
+      "PM2.5": 74.0,
+      "SO2": 4.0
+    }
+  },
+  {
+    "city": "Ludhiana",
+    "state": "Punjab",
+    "pollutants": {
+      "CO": 38.0,
+      "NH3": 12.0,
+      "NO2": 49.0,
+      "OZONE": 65.0,
+      "PM10": 86.0,
+      "PM2.5": 74.0,
+      "SO2": 21.0
+    }
+  },
+  {
+    "city": "Jalandhar",
+    "state": "Punjab",
+    "pollutants": {
+      "CO": 58.0,
+      "NH3": 6.0,
+      "NO2": 21.0,
+      "OZONE": 46.0,
+      "PM10": 66.0,
+      "PM2.5": 74.0,
+      "SO2": 17.0
+    }
+  },
+  {
+    "city": "Barbil",
+    "state": "Odisha",
+    "pollutants": {
+      "CO": 71.0,
+      "NH3": 1.0,
+      "NO2": 16.0,
+      "OZONE": 88.0,
+      "PM10": 89.0,
+      "PM2.5": 74.0,
+      "SO2": 24.0
+    }
+  },
+  {
+    "city": "Kanpur",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 36.0,
+      "NH3": 2.5,
+      "NO2": 34.0,
+      "OZONE": 23.3,
+      "PM10": 89.0,
+      "PM2.5": 72.3,
+      "SO2": 26.3
+    }
+  },
+  {
+    "city": "Mehsana",
+    "state": "Gujarat",
+    "pollutants": {
+      "CO": 70.0,
+      "NH3": 2.0,
+      "NO2": 19.0,
+      "OZONE": 16.0,
+      "PM10": 78.0,
+      "PM2.5": 71.0,
+      "SO2": 12.0
+    }
+  },
+  {
+    "city": "Baddi",
+    "state": "Himachal Pradesh",
+    "pollutants": {
+      "CO": 45.0,
+      "NH3": 4.0,
+      "NO2": 14.0,
+      "OZONE": 177.0,
+      "PM10": 113.0,
+      "PM2.5": 71.0,
+      "SO2": 23.0
+    }
+  },
+  {
+    "city": "Ujjain",
+    "state": "Madhya Pradesh",
+    "pollutants": {
+      "CO": 42.0,
+      "NH3": 8.0,
+      "NO2": 40.0,
+      "OZONE": 48.0,
+      "PM10": 105.0,
+      "PM2.5": 70.0,
+      "SO2": 3.0
+    }
+  },
+  {
+    "city": "Kota",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 16.7,
+      "NH3": 7.7,
+      "NO2": 32.0,
+      "OZONE": 42.0,
+      "PM10": 94.3,
+      "PM2.5": 67.0,
+      "SO2": 9.7
+    }
+  },
+  {
+    "city": "Khurja",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 12.0,
+      "NH3": 1.0,
+      "NO2": 12.0,
+      "OZONE": 20.0,
+      "PM10": 94.0,
+      "PM2.5": 67.0,
+      "SO2": 10.0
+    }
+  },
+  {
+    "city": "Fatehabad",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 39.0,
+      "NH3": 14.0,
+      "NO2": 19.0,
+      "OZONE": 56.0,
+      "PM10": 110.0,
+      "PM2.5": 67.0,
+      "SO2": 18.0
+    }
+  },
+  {
+    "city": "Vijayawada",
+    "state": "Andhra_Pradesh",
+    "pollutants": {
+      "CO": 22.8,
+      "NH3": 3.8,
+      "NO2": 21.0,
+      "OZONE": 36.2,
+      "PM10": 64.8,
+      "PM2.5": 66.8,
+      "SO2": 12.2
+    }
+  },
+  {
+    "city": "Mandikhera",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 15.0,
+      "NH3": 10.0,
+      "NO2": 22.0,
+      "OZONE": 76.0,
+      "PM10": 77.0,
+      "PM2.5": 66.0,
+      "SO2": 7.0
+    }
+  },
+  {
+    "city": "Dausa",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 30.0,
+      "NH3": 13.0,
+      "NO2": 32.0,
+      "OZONE": 54.0,
+      "PM10": 117.0,
+      "PM2.5": 66.0,
+      "SO2": 2.0
+    }
+  },
+  {
+    "city": "Chittorgarh",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 13.0,
+      "NH3": 8.0,
+      "NO2": 22.0,
+      "OZONE": 96.0,
+      "PM10": 88.0,
+      "PM2.5": 66.0,
+      "SO2": 5.0
+    }
+  },
+  {
+    "city": "Patna",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 35.2,
+      "NH3": 5.8,
+      "NO2": 20.4,
+      "OZONE": 54.5,
+      "PM10": 90.6,
+      "PM2.5": 65.6,
+      "SO2": 8.2
+    }
+  },
+  {
+    "city": "Keonjhar",
+    "state": "Odisha",
+    "pollutants": {
+      "CO": 28.0,
+      "NH3": 2.0,
+      "NO2": 15.0,
+      "OZONE": 34.0,
+      "PM10": 61.0,
+      "PM2.5": 64.0,
+      "SO2": 11.0
+    }
+  },
+  {
+    "city": "Tumidih",
+    "state": "Chhattisgarh",
+    "pollutants": {
+      "CO": 30.0,
+      "NH3": 2.0,
+      "NO2": 62.0,
+      "OZONE": 117.0,
+      "PM10": 60.0,
+      "PM2.5": 63.0,
+      "SO2": 9.0
+    }
+  },
+  {
+    "city": "Chhapra",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 88.0,
+      "NH3": 3.0,
+      "NO2": 3.0,
+      "OZONE": 4.0,
+      "PM10": 117.0,
+      "PM2.5": 63.0,
+      "SO2": 20.0
+    }
+  },
+  {
+    "city": "Rourkela",
+    "state": "Odisha",
+    "pollutants": {
+      "CO": 47.0,
+      "NH3": 1.0,
+      "NO2": 12.5,
+      "OZONE": 16.0,
+      "PM10": 75.7,
+      "PM2.5": 62.3,
+      "SO2": 5.0
+    }
+  },
+  {
+    "city": "Guntur",
+    "state": "Andhra_Pradesh",
+    "pollutants": {
+      "CO": 27.0,
+      "NH3": 7.0,
+      "NO2": 36.0,
+      "OZONE": 50.0,
+      "PM10": 59.0,
+      "PM2.5": 61.0,
+      "SO2": 16.0
+    }
+  },
+  {
+    "city": "Agra",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 15.8,
+      "NH3": 4.2,
+      "NO2": 17.8,
+      "OZONE": 22.3,
+      "PM10": 99.8,
+      "PM2.5": 61.0,
+      "SO2": 16.0
+    }
+  },
+  {
+    "city": "Nandesari",
+    "state": "Gujarat",
+    "pollutants": {
+      "CO": 24.0,
+      "NO2": 13.0,
+      "PM10": 69.0,
+      "PM2.5": 60.0,
+      "SO2": 3.0
+    }
+  },
+  {
+    "city": "Machilipatnam",
+    "state": "Andhra_Pradesh",
+    "pollutants": {
+      "CO": 23.0,
+      "NH3": 5.0,
+      "NO2": 12.0,
+      "OZONE": 32.0,
+      "PM10": 56.0,
+      "PM2.5": 60.0,
+      "SO2": 20.0
+    }
+  },
+  {
+    "city": "Bilaspur",
+    "state": "Chhattisgarh",
+    "pollutants": {
+      "CO": 38.0,
+      "NO2": 21.0,
+      "PM10": 68.0,
+      "PM2.5": 60.0,
+      "SO2": 15.0
+    }
+  },
+  {
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 33.5,
+      "NH3": 8.2,
+      "NO2": 34.2,
+      "OZONE": 45.5,
+      "PM10": 84.0,
+      "PM2.5": 59.2,
+      "SO2": 9.2
+    }
+  },
+  {
+    "city": "Dharwad",
+    "state": "Karnataka",
+    "pollutants": {
+      "CO": 51.0,
+      "NH3": 6.0,
+      "NO2": 26.0,
+      "OZONE": 27.0,
+      "PM10": 84.0,
+      "PM2.5": 59.0,
+      "SO2": 7.0
+    }
+  },
+  {
+    "city": "Alwar",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 31.0,
+      "NH3": 9.0,
+      "NO2": 69.0,
+      "OZONE": 45.0,
+      "PM10": 85.0,
+      "PM2.5": 59.0,
+      "SO2": 40.0
+    }
+  },
+  {
+    "city": "Ajmer",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 32.0,
+      "NH3": 9.0,
+      "NO2": 27.0,
+      "OZONE": 19.0,
+      "PM10": 86.0,
+      "PM2.5": 59.0,
+      "SO2": 12.0
+    }
+  },
+  {
+    "city": "Visakhapatnam",
+    "state": "Andhra_Pradesh",
+    "pollutants": {
+      "CO": 14.0,
+      "NH3": 3.0,
+      "NO2": 43.0,
+      "OZONE": 60.0,
+      "PM10": 127.0,
+      "PM2.5": 58.0,
+      "SO2": 22.0
+    }
+  },
+  {
+    "city": "Vadodara",
+    "state": "Gujarat",
+    "pollutants": {
+      "CO": 80.0,
+      "NH3": 2.0,
+      "NO2": 12.0,
+      "OZONE": 5.0,
+      "PM10": 72.0,
+      "PM2.5": 58.0,
+      "SO2": 6.0
+    }
+  },
+  {
+    "city": "Panchkula",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 43.0,
+      "NO2": 24.0,
+      "OZONE": 59.0,
+      "PM2.5": 58.0,
+      "SO2": 14.0
+    }
+  },
+  {
+    "city": "Nagaon",
+    "state": "Assam",
+    "pollutants": {
+      "CO": 22.0,
+      "NH3": 4.0,
+      "NO2": 3.0,
+      "OZONE": 11.0,
+      "PM10": 52.0,
+      "PM2.5": 58.0,
+      "SO2": 11.0
+    }
+  },
+  {
+    "city": "Eluru",
+    "state": "Andhra_Pradesh",
+    "pollutants": {
+      "CO": 24.0,
+      "NH3": 4.0,
+      "NO2": 24.0,
+      "OZONE": 50.0,
+      "PM10": 57.0,
+      "PM2.5": 57.0,
+      "SO2": 8.0
+    }
+  },
+  {
+    "city": "Jhunjhunu",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 18.0,
+      "NH3": 13.0,
+      "NO2": 20.0,
+      "OZONE": 110.0,
+      "PM10": 113.0,
+      "PM2.5": 56.0,
+      "SO2": 3.0
+    }
+  },
+  {
+    "city": "Chittoor",
+    "state": "Andhra_Pradesh",
+    "pollutants": {
+      "CO": 20.0,
+      "NH3": 5.0,
+      "NO2": 30.0,
+      "OZONE": 51.0,
+      "PM10": 59.0,
+      "PM2.5": 55.0,
+      "SO2": 15.0
+    }
+  },
+  {
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "pollutants": {
+      "CO": 19.0,
+      "NH3": 10.2,
+      "NO2": 27.1,
+      "OZONE": 30.7,
+      "PM10": 85.4,
+      "PM2.5": 53.3,
+      "SO2": 16.6
+    }
+  },
+  {
+    "city": "Rajkot",
+    "state": "Gujarat",
+    "pollutants": {
+      "CO": 74.0,
+      "NH3": 2.0,
+      "NO2": 59.0,
+      "OZONE": 8.0,
+      "PM10": 86.0,
+      "PM2.5": 53.0,
+      "SO2": 8.0
+    }
+  },
+  {
+    "city": "Anantapur",
+    "state": "Andhra_Pradesh",
+    "pollutants": {
+      "CO": 32.0,
+      "NH3": 5.0,
+      "NO2": 19.0,
+      "OZONE": 46.0,
+      "PM10": 51.0,
+      "PM2.5": 53.0,
+      "SO2": 14.0
+    }
+  },
+  {
+    "city": "Rajsamand",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 19.0,
+      "NH3": 8.0,
+      "NO2": 18.0,
+      "OZONE": 66.0,
+      "PM10": 82.0,
+      "PM2.5": 52.0,
+      "SO2": 8.0
+    }
+  },
+  {
+    "city": "Malegaon",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 19.0,
+      "OZONE": 36.0,
+      "PM10": 66.0,
+      "PM2.5": 52.0,
+      "SO2": 20.0
+    }
+  },
+  {
+    "city": "Firozabad",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 35.5,
+      "NH3": 2.0,
+      "NO2": 16.0,
+      "OZONE": 7.5,
+      "PM10": 75.0,
+      "PM2.5": 52.0,
+      "SO2": 19.5
+    }
+  },
+  {
+    "city": "Thane",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 23.5,
+      "NH3": 1.5,
+      "NO2": 13.0,
+      "OZONE": 47.5,
+      "PM10": 74.5,
+      "PM2.5": 51.5,
+      "SO2": 5.5
+    }
+  },
+  {
+    "city": "Ratlam",
+    "state": "Madhya Pradesh",
+    "pollutants": {
+      "NO2": 19.0,
+      "PM10": 95.0,
+      "PM2.5": 51.0,
+      "SO2": 62.0
+    }
+  },
+  {
+    "city": "Pratapgarh",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 11.0,
+      "NH3": 7.0,
+      "NO2": 19.0,
+      "OZONE": 75.0,
+      "PM10": 88.0,
+      "PM2.5": 51.0,
+      "SO2": 2.0
+    }
+  },
+  {
+    "city": "Dewas",
+    "state": "Madhya Pradesh",
+    "pollutants": {
+      "CO": 31.0,
+      "NH3": 3.0,
+      "NO2": 107.0,
+      "OZONE": 16.0,
+      "PM10": 97.0,
+      "PM2.5": 51.0,
+      "SO2": 26.0
+    }
+  },
+  {
+    "city": "Moradabad",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 36.2,
+      "NH3": 5.3,
+      "NO2": 22.8,
+      "OZONE": 66.7,
+      "PM10": 77.2,
+      "PM2.5": 50.5,
+      "SO2": 28.4
+    }
+  },
+  {
+    "city": "Durgapur",
+    "state": "West_Bengal",
+    "pollutants": {
+      "CO": 45.3,
+      "NH3": 3.3,
+      "NO2": 31.0,
+      "OZONE": 31.0,
+      "PM10": 87.7,
+      "PM2.5": 50.5,
+      "SO2": 16.3
+    }
+  },
+  {
+    "city": "Satna",
+    "state": "Madhya Pradesh",
+    "pollutants": {
+      "NO2": 12.0,
+      "OZONE": 51.0,
+      "PM10": 70.0,
+      "PM2.5": 50.0,
+      "SO2": 20.0
+    }
+  },
+  {
+    "city": "Palwal",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 62.0,
+      "NH3": 9.0,
+      "NO2": 24.0,
+      "OZONE": 24.0,
+      "PM10": 83.0,
+      "PM2.5": 50.0,
+      "SO2": 13.0
+    }
+  },
+  {
+    "city": "Bhiwandi",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 16.0,
+      "NH3": 4.0,
+      "NO2": 21.0,
+      "OZONE": 54.0,
+      "PM10": 68.0,
+      "PM2.5": 50.0,
+      "SO2": 8.0
+    }
+  },
+  {
+    "city": "Bhilwara",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 30.0,
+      "NH3": 3.0,
+      "NO2": 10.0,
+      "OZONE": 67.0,
+      "PM10": 94.0,
+      "PM2.5": 50.0,
+      "SO2": 9.0
+    }
+  },
+  {
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "pollutants": {
+      "CO": 56.8,
+      "NH3": 8.0,
+      "NO2": 48.0,
+      "OZONE": 9.5,
+      "PM10": 67.5,
+      "PM2.5": 49.8,
+      "SO2": 14.5
+    }
+  },
+  {
+    "city": "Bihar Sharif",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 50.0,
+      "NH3": 3.0,
+      "NO2": 9.0,
+      "OZONE": 2.0,
+      "PM10": 37.0,
+      "PM2.5": 49.0,
+      "SO2": 7.0
+    }
+  },
+  {
+    "city": "Begusarai",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 17.0,
+      "NH3": 16.0,
+      "NO2": 13.0,
+      "OZONE": 40.0,
+      "PM10": 54.0,
+      "PM2.5": 49.0,
+      "SO2": 40.0
+    }
+  },
+  {
+    "city": "Badlapur",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 40.0,
+      "NH3": 6.0,
+      "NO2": 22.0,
+      "OZONE": 56.0,
+      "PM10": 67.0,
+      "PM2.5": 49.0,
+      "SO2": 6.0
+    }
+  },
+  {
+    "city": "Guwahati",
+    "state": "Assam",
+    "pollutants": {
+      "CO": 18.7,
+      "NH3": 2.8,
+      "NO2": 16.0,
+      "OZONE": 24.0,
+      "PM10": 58.0,
+      "PM2.5": 48.0,
+      "SO2": 26.8
+    }
+  },
+  {
+    "city": "Gorakhpur",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 5.0,
+      "NH3": 1.0,
+      "NO2": 11.0,
+      "OZONE": 11.0,
+      "PM10": 71.0,
+      "PM2.5": 48.0,
+      "SO2": 38.0
+    }
+  },
+  {
+    "city": "Buxar",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 24.0,
+      "NH3": 3.0,
+      "NO2": 9.0,
+      "OZONE": 123.0,
+      "PM10": 44.0,
+      "PM2.5": 48.0,
+      "SO2": 27.0
+    }
+  },
+  {
+    "city": "Belapur",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 6.0,
+      "NH3": 5.0,
+      "NO2": 27.0,
+      "OZONE": 36.0,
+      "PM10": 69.0,
+      "PM2.5": 48.0,
+      "SO2": 12.0
+    }
+  },
+  {
+    "city": "Barrackpore",
+    "state": "West_Bengal",
+    "pollutants": {
+      "CO": 34.0,
+      "NH3": 7.0,
+      "NO2": 20.0,
+      "OZONE": 29.0,
+      "PM10": 51.0,
+      "PM2.5": 48.0,
+      "SO2": 9.0
+    }
+  },
+  {
+    "city": "Akola",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 18.0,
+      "NH3": 7.0,
+      "NO2": 10.0,
+      "OZONE": 68.0,
+      "PM10": 66.0,
+      "PM2.5": 48.0,
+      "SO2": 14.0
+    }
+  },
+  {
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "pollutants": {
+      "CO": 27.4,
+      "NH3": 3.2,
+      "NO2": 17.5,
+      "OZONE": 31.8,
+      "PM10": 71.1,
+      "PM2.5": 47.2,
+      "SO2": 12.2
+    }
+  },
+  {
+    "city": "Katni",
+    "state": "Madhya Pradesh",
+    "pollutants": {
+      "CO": 33.0,
+      "NH3": 4.0,
+      "NO2": 21.0,
+      "OZONE": 85.0,
+      "PM10": 110.0,
+      "PM2.5": 47.0,
+      "SO2": 43.0
+    }
+  },
+  {
+    "city": "Jalore",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 20.0,
+      "NH3": 4.0,
+      "NO2": 11.0,
+      "OZONE": 65.0,
+      "PM10": 115.0,
+      "PM2.5": 47.0,
+      "SO2": 7.0
+    }
+  },
+  {
+    "city": "Hanumangarh",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 16.0,
+      "NH3": 9.0,
+      "NO2": 20.0,
+      "OZONE": 86.0,
+      "PM10": 146.0,
+      "PM2.5": 47.0,
+      "SO2": 6.0
+    }
+  },
+  {
+    "city": "Gwalior",
+    "state": "Madhya Pradesh",
+    "pollutants": {
+      "CO": 29.0,
+      "NH3": 5.0,
+      "NO2": 41.0,
+      "OZONE": 89.7,
+      "PM10": 101.0,
+      "PM2.5": 47.0,
+      "SO2": 10.5
+    }
+  },
+  {
+    "city": "Howrah",
+    "state": "West_Bengal",
+    "pollutants": {
+      "CO": 38.2,
+      "NH3": 4.0,
+      "NO2": 28.8,
+      "OZONE": 30.6,
+      "PM10": 58.6,
+      "PM2.5": 46.6,
+      "SO2": 8.0
+    }
+  },
+  {
+    "city": "Chandrapur",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 35.0,
+      "NH3": 3.5,
+      "NO2": 24.5,
+      "OZONE": 58.5,
+      "PM10": 79.0,
+      "PM2.5": 46.5,
+      "SO2": 9.5
+    }
+  },
+  {
+    "city": "Suakati",
+    "state": "Odisha",
+    "pollutants": {
+      "CO": 15.0,
+      "NH3": 4.0,
+      "NO2": 10.0,
+      "OZONE": 41.0,
+      "PM10": 58.0,
+      "PM2.5": 46.0,
+      "SO2": 11.0
+    }
+  },
+  {
+    "city": "Nalbari",
+    "state": "Assam",
+    "pollutants": {
+      "CO": 21.0,
+      "NH3": 6.0,
+      "NO2": 14.0,
+      "OZONE": 15.0,
+      "PM10": 36.0,
+      "PM2.5": 46.0,
+      "SO2": 7.0
+    }
+  },
+  {
+    "city": "Karauli",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 7.0,
+      "NH3": 9.0,
+      "NO2": 33.0,
+      "OZONE": 72.0,
+      "PM10": 99.0,
+      "PM2.5": 46.0
+    }
+  },
+  {
+    "city": "Byasanagar",
+    "state": "Odisha",
+    "pollutants": {
+      "CO": 76.0,
+      "NH3": 2.0,
+      "NO2": 11.0,
+      "OZONE": 82.0,
+      "PM10": 54.0,
+      "PM2.5": 46.0,
+      "SO2": 11.0
+    }
+  },
+  {
+    "city": "Surat",
+    "state": "Gujarat",
+    "pollutants": {
+      "CO": 25.5,
+      "NO2": 7.0,
+      "OZONE": 13.0,
+      "PM10": 59.0,
+      "PM2.5": 45.5,
+      "SO2": 10.0
+    }
+  },
+  {
+    "city": "Silchar",
+    "state": "Assam",
+    "pollutants": {
+      "CO": 23.0,
+      "NH3": 1.0,
+      "NO2": 17.0,
+      "OZONE": 7.0,
+      "PM10": 53.0,
+      "PM2.5": 44.0,
+      "SO2": 6.0
+    }
+  },
+  {
+    "city": "Chhal",
+    "state": "Chhattisgarh",
+    "pollutants": {
+      "CO": 23.0,
+      "NH3": 5.0,
+      "NO2": 10.0,
+      "OZONE": 23.0,
+      "PM10": 52.0,
+      "PM2.5": 44.0,
+      "SO2": 8.0
+    }
+  },
+  {
+    "city": "Bundi",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 13.0,
+      "NH3": 5.0,
+      "NO2": 28.0,
+      "OZONE": 53.0,
+      "PM10": 78.0,
+      "PM2.5": 44.0,
+      "SO2": 9.0
+    }
+  },
+  {
+    "city": "Thrissur",
+    "state": "Kerala",
+    "pollutants": {
+      "CO": 15.0,
+      "NO2": 8.0,
+      "OZONE": 28.0,
+      "PM10": 67.0,
+      "PM2.5": 43.0
+    }
+  },
+  {
+    "city": "Jhalawar",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 67.0,
+      "NH3": 7.0,
+      "NO2": 20.0,
+      "OZONE": 82.0,
+      "PM10": 70.0,
+      "PM2.5": 43.0,
+      "SO2": 4.0
+    }
+  },
+  {
+    "city": "Dungarpur",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 29.0,
+      "NH3": 9.0,
+      "NO2": 2.0,
+      "OZONE": 59.0,
+      "PM10": 82.0,
+      "PM2.5": 43.0,
+      "SO2": 6.0
+    }
+  },
+  {
+    "city": "Bhagalpur",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 17.5,
+      "NH3": 1.0,
+      "NO2": 9.5,
+      "OZONE": 26.5,
+      "PM10": 83.0,
+      "PM2.5": 43.0,
+      "SO2": 18.5
+    }
+  },
+  {
+    "city": "Balasore",
+    "state": "Odisha",
+    "pollutants": {
+      "CO": 28.0,
+      "NH3": 2.0,
+      "NO2": 16.0,
+      "OZONE": 52.0,
+      "PM10": 56.0,
+      "PM2.5": 43.0
+    }
+  },
+  {
+    "city": "Jabalpur",
+    "state": "Madhya Pradesh",
+    "pollutants": {
+      "CO": 43.2,
+      "NH3": 2.5,
+      "NO2": 23.0,
+      "OZONE": 88.8,
+      "PM10": 57.5,
+      "PM2.5": 42.5,
+      "SO2": 13.0
+    }
+  },
+  {
+    "city": "Kannur",
+    "state": "Kerala",
+    "pollutants": {
+      "CO": 9.0,
+      "NH3": 1.0,
+      "NO2": 13.0,
+      "OZONE": 31.0,
+      "PM10": 55.0,
+      "PM2.5": 42.0,
+      "SO2": 1.0
+    }
+  },
+  {
+    "city": "Boisar",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 18.0,
+      "NH3": 4.0,
+      "NO2": 18.0,
+      "OZONE": 31.0,
+      "PM10": 47.0,
+      "PM2.5": 42.0,
+      "SO2": 16.0
+    }
+  },
+  {
+    "city": "Baran",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 79.0,
+      "NH3": 10.0,
+      "NO2": 13.0,
+      "OZONE": 87.0,
+      "PM10": 80.0,
+      "PM2.5": 42.0,
+      "SO2": 9.0
+    }
+  },
+  {
+    "city": "Varanasi",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 11.5,
+      "NH3": 1.0,
+      "NO2": 13.2,
+      "OZONE": 15.0,
+      "PM10": 68.2,
+      "PM2.5": 41.8,
+      "SO2": 23.0
+    }
+  },
+  {
+    "city": "Asansol",
+    "state": "West_Bengal",
+    "pollutants": {
+      "CO": 28.7,
+      "NH3": 5.0,
+      "NO2": 16.0,
+      "OZONE": 43.2,
+      "PM10": 49.0,
+      "PM2.5": 41.8,
+      "SO2": 26.2
+    }
+  },
+  {
+    "city": "Kolkata",
+    "state": "West_Bengal",
+    "pollutants": {
+      "CO": 31.0,
+      "NH3": 7.4,
+      "NO2": 30.1,
+      "OZONE": 28.4,
+      "PM10": 54.3,
+      "PM2.5": 41.7,
+      "SO2": 8.1
+    }
+  },
+  {
+    "city": "Sirohi",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 18.0,
+      "NH3": 2.0,
+      "NO2": 8.0,
+      "OZONE": 55.0,
+      "PM10": 101.0,
+      "PM2.5": 41.0,
+      "SO2": 4.0
+    }
+  },
+  {
+    "city": "Rajamahendravaram",
+    "state": "Andhra_Pradesh",
+    "pollutants": {
+      "CO": 26.0,
+      "NH3": 4.0,
+      "NO2": 20.0,
+      "OZONE": 41.0,
+      "PM10": 65.0,
+      "PM2.5": 41.0,
+      "SO2": 8.0
+    }
+  },
+  {
+    "city": "Jalgaon",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 36.0,
+      "NH3": 4.0,
+      "NO2": 8.0,
+      "OZONE": 55.0,
+      "PM10": 66.0,
+      "PM2.5": 41.0,
+      "SO2": 5.0
+    }
+  },
+  {
+    "city": "Jodhpur",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 20.6,
+      "NH3": 6.8,
+      "NO2": 13.8,
+      "OZONE": 51.8,
+      "PM10": 95.2,
+      "PM2.5": 40.8,
+      "SO2": 3.6
+    }
+  },
+  {
+    "city": "Aurangabad",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 49.5,
+      "NH3": 5.0,
+      "NO2": 10.0,
+      "OZONE": 40.0,
+      "PM10": 62.3,
+      "PM2.5": 40.5,
+      "SO2": 21.7
+    }
+  },
+  {
+    "city": "Rairangpur",
+    "state": "Odisha",
+    "pollutants": {
+      "CO": 14.0,
+      "NH3": 3.0,
+      "NO2": 6.0,
+      "OZONE": 33.0,
+      "PM10": 78.0,
+      "PM2.5": 40.0,
+      "SO2": 6.0
+    }
+  },
+  {
+    "city": "Jaisalmer",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 10.0,
+      "NH3": 9.0,
+      "NO2": 12.0,
+      "OZONE": 57.0,
+      "PM10": 91.0,
+      "PM2.5": 40.0,
+      "SO2": 2.0
+    }
+  },
+  {
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "pollutants": {
+      "CO": 24.7,
+      "NH3": 4.3,
+      "NO2": 17.0,
+      "OZONE": 47.3,
+      "PM10": 75.3,
+      "PM2.5": 39.3,
+      "SO2": 10.3
+    }
+  },
+  {
+    "city": "Maihar",
+    "state": "Madhya Pradesh",
+    "pollutants": {
+      "CO": 54.0,
+      "NO2": 33.0,
+      "PM10": 45.0,
+      "PM2.5": 39.0,
+      "SO2": 9.0
+    }
+  },
+  {
+    "city": "Latur",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 8.0,
+      "NH3": 5.0,
+      "NO2": 18.0,
+      "OZONE": 56.0,
+      "PM10": 52.0,
+      "PM2.5": 39.0,
+      "SO2": 4.0
+    }
+  },
+  {
+    "city": "Kalyan",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 100.0,
+      "OZONE": 24.0,
+      "PM10": 93.0,
+      "PM2.5": 39.0
+    }
+  },
+  {
+    "city": "Dehradun",
+    "state": "Uttarakhand",
+    "pollutants": {
+      "CO": 20.0,
+      "NO2": 4.0,
+      "OZONE": 61.0,
+      "PM10": 51.0,
+      "PM2.5": 39.0,
+      "SO2": 1.0
+    }
+  },
+  {
+    "city": "Churu",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 20.0,
+      "NH3": 8.0,
+      "NO2": 14.0,
+      "OZONE": 100.0,
+      "PM10": 188.0,
+      "PM2.5": 39.0,
+      "SO2": 3.0
+    }
+  },
+  {
+    "city": "Bikaner",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 55.0,
+      "NH3": 3.0,
+      "NO2": 27.0,
+      "OZONE": 48.0,
+      "PM10": 210.0,
+      "PM2.5": 39.0,
+      "SO2": 8.0
+    }
+  },
+  {
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 20.0,
+      "NH3": 3.8,
+      "NO2": 12.0,
+      "OZONE": 69.0,
+      "PM10": 54.2,
+      "PM2.5": 38.8,
+      "SO2": 17.5
+    }
+  },
+  {
+    "city": "Gandhinagar",
+    "state": "Gujarat",
+    "pollutants": {
+      "CO": 19.0,
+      "NH3": 2.7,
+      "NO2": 17.7,
+      "OZONE": 30.3,
+      "PM10": 85.3,
+      "PM2.5": 38.7,
+      "SO2": 7.0
+    }
+  },
+  {
+    "city": "Kashipur",
+    "state": "Uttarakhand",
+    "pollutants": {
+      "CO": 10.0,
+      "NH3": 4.0,
+      "NO2": 12.0,
+      "OZONE": 47.0,
+      "PM10": 38.0,
+      "PM2.5": 38.0,
+      "SO2": 6.0
+    }
+  },
+  {
+    "city": "Araria",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 22.0,
+      "NH3": 5.0,
+      "NO2": 15.0,
+      "OZONE": 10.0,
+      "PM10": 49.0,
+      "PM2.5": 38.0,
+      "SO2": 49.0
+    }
+  },
+  {
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 16.5,
+      "NH3": 2.8,
+      "NO2": 7.0,
+      "OZONE": 26.8,
+      "PM10": 45.2,
+      "PM2.5": 37.5,
+      "SO2": 2.8
+    }
+  },
+  {
+    "city": "Kunjemura",
+    "state": "Chhattisgarh",
+    "pollutants": {
+      "CO": 31.0,
+      "NH3": 2.0,
+      "NO2": 26.0,
+      "OZONE": 28.0,
+      "PM10": 67.0,
+      "PM2.5": 37.0,
+      "SO2": 12.0
+    }
+  },
+  {
+    "city": "Hubballi",
+    "state": "Karnataka",
+    "pollutants": {
+      "CO": 19.0,
+      "NH3": 2.0,
+      "NO2": 10.0,
+      "OZONE": 23.0,
+      "PM10": 55.0,
+      "PM2.5": 37.0,
+      "SO2": 2.0
+    }
+  },
+  {
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "pollutants": {
+      "CO": 73.0,
+      "NH3": 2.0,
+      "NO2": 7.5,
+      "OZONE": 81.5,
+      "PM10": 82.0,
+      "PM2.5": 37.0,
+      "SO2": 7.0
+    }
+  },
+  {
+    "city": "Virar",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 12.0,
+      "NH3": 5.0,
+      "NO2": 12.0,
+      "OZONE": 41.0,
+      "PM10": 54.0,
+      "PM2.5": 36.0,
+      "SO2": 2.0
+    }
+  },
+  {
+    "city": "Prayagraj",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 13.3,
+      "NH3": 8.7,
+      "NO2": 7.7,
+      "OZONE": 36.7,
+      "PM10": 60.3,
+      "PM2.5": 36.0,
+      "SO2": 28.3
+    }
+  },
+  {
+    "city": "Nagaur",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 30.0,
+      "NH3": 10.0,
+      "NO2": 8.0,
+      "OZONE": 51.0,
+      "PM10": 167.0,
+      "PM2.5": 36.0,
+      "SO2": 5.0
+    }
+  },
+  {
+    "city": "Jalna",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 10.0,
+      "NH3": 4.0,
+      "NO2": 18.0,
+      "OZONE": 40.0,
+      "PM10": 41.0,
+      "PM2.5": 35.0
+    }
+  },
+  {
+    "city": "Haldia",
+    "state": "West_Bengal",
+    "pollutants": {
+      "CO": 20.0,
+      "NH3": 5.0,
+      "NO2": 12.0,
+      "OZONE": 70.0,
+      "PM10": 56.0,
+      "PM2.5": 35.0,
+      "SO2": 8.0
+    }
+  },
+  {
+    "city": "Cuttack",
+    "state": "Odisha",
+    "pollutants": {
+      "CO": 72.0,
+      "NH3": 4.0,
+      "NO2": 30.0,
+      "OZONE": 86.0,
+      "PM10": 80.0,
+      "PM2.5": 35.0
+    }
+  },
+  {
+    "city": "Bagalkot",
+    "state": "Karnataka",
+    "pollutants": {
+      "CO": 34.0,
+      "NH3": 1.0,
+      "NO2": 12.0,
+      "OZONE": 25.0,
+      "PM10": 50.0,
+      "PM2.5": 35.0,
+      "SO2": 7.0
+    }
+  },
+  {
+    "city": "Coimbatore",
+    "state": "TamilNadu",
+    "pollutants": {
+      "CO": 18.0,
+      "NH3": 1.0,
+      "NO2": 16.5,
+      "OZONE": 20.0,
+      "PM10": 23.0,
+      "PM2.5": 34.5,
+      "SO2": 13.5
+    }
+  },
+  {
+    "city": "Sikar",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 19.0,
+      "NH3": 5.0,
+      "NO2": 16.0,
+      "OZONE": 65.0,
+      "PM10": 132.0,
+      "PM2.5": 34.0,
+      "SO2": 2.0
+    }
+  },
+  {
+    "city": "Raipur",
+    "state": "Chhattisgarh",
+    "pollutants": {
+      "CO": 16.0,
+      "NH3": 2.5,
+      "NO2": 9.2,
+      "OZONE": 28.0,
+      "PM10": 52.2,
+      "PM2.5": 34.0,
+      "SO2": 13.0
+    }
+  },
+  {
+    "city": "Bareilly",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 49.0,
+      "NH3": 1.0,
+      "NO2": 8.5,
+      "PM10": 48.5,
+      "PM2.5": 33.5,
+      "SO2": 59.5
+    }
+  },
+  {
+    "city": "Parbhani",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 12.0,
+      "NH3": 4.0,
+      "NO2": 56.0,
+      "PM10": 47.0,
+      "PM2.5": 33.0,
+      "SO2": 10.0
+    }
+  },
+  {
+    "city": "Dhule",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 5.0,
+      "NH3": 1.0,
+      "NO2": 6.0,
+      "OZONE": 31.0,
+      "PM10": 90.0,
+      "PM2.5": 33.0,
+      "SO2": 5.0
+    }
+  },
+  {
+    "city": "Ahmednagar",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 14.0,
+      "NH3": 4.0,
+      "NO2": 18.0,
+      "OZONE": 46.0,
+      "PM10": 40.0,
+      "PM2.5": 33.0,
+      "SO2": 8.0
+    }
+  },
+  {
+    "city": "Chennai",
+    "state": "TamilNadu",
+    "pollutants": {
+      "CO": 31.6,
+      "NH3": 4.2,
+      "NO2": 11.1,
+      "OZONE": 21.8,
+      "PM10": 59.1,
+      "PM2.5": 32.4,
+      "SO2": 7.6
+    }
+  },
+  {
+    "city": "Sawai Madhopur",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 24.0,
+      "NH3": 8.0,
+      "NO2": 19.0,
+      "OZONE": 45.0,
+      "PM10": 95.0,
+      "PM2.5": 32.0,
+      "SO2": 3.0
+    }
+  },
+  {
+    "city": "Brajrajnagar",
+    "state": "Odisha",
+    "pollutants": {
+      "CO": 25.0,
+      "NH3": 10.0,
+      "NO2": 109.0,
+      "OZONE": 55.0,
+      "PM10": 45.0,
+      "PM2.5": 32.0,
+      "SO2": 24.0
+    }
+  },
+  {
+    "city": "Amaravati",
+    "state": "Andhra_Pradesh",
+    "pollutants": {
+      "CO": 16.0,
+      "NH3": 3.0,
+      "NO2": 25.0,
+      "OZONE": 81.0,
+      "PM10": 55.0,
+      "PM2.5": 32.0,
+      "SO2": 17.0
+    }
+  },
+  {
+    "city": "Munger",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 17.0,
+      "NH3": 3.0,
+      "NO2": 7.0,
+      "OZONE": 6.0,
+      "PM10": 28.0,
+      "PM2.5": 31.0,
+      "SO2": 44.0
+    }
+  },
+  {
+    "city": "Pune",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 53.2,
+      "NH3": 1.0,
+      "NO2": 23.2,
+      "OZONE": 29.2,
+      "PM10": 57.6,
+      "PM2.5": 30.6,
+      "SO2": 13.0
+    }
+  },
+  {
+    "city": "Vijayapura",
+    "state": "Karnataka",
+    "pollutants": {
+      "CO": 20.0,
+      "NH3": 4.0,
+      "NO2": 11.0,
+      "OZONE": 16.0,
+      "PM10": 39.0,
+      "PM2.5": 30.0,
+      "SO2": 3.0
+    }
+  },
+  {
+    "city": "Rishikesh",
+    "state": "Uttarakhand",
+    "pollutants": {
+      "CO": 19.0,
+      "NO2": 4.0,
+      "OZONE": 93.0,
+      "PM10": 30.0,
+      "PM2.5": 30.0,
+      "SO2": 3.0
+    }
+  },
+  {
+    "city": "Navi Mumbai",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 14.5,
+      "NH3": 4.5,
+      "NO2": 29.5,
+      "OZONE": 27.3,
+      "PM10": 57.3,
+      "PM2.5": 30.0,
+      "SO2": 14.0
+    }
+  },
+  {
+    "city": "Kohima",
+    "state": "Nagaland",
+    "pollutants": {
+      "CO": 6.0,
+      "NH3": 1.0,
+      "NO2": 4.0,
+      "OZONE": 1.0,
+      "PM10": 26.0,
+      "PM2.5": 30.0,
+      "SO2": 41.0
+    }
+  },
+  {
+    "city": "Chandigarh",
+    "state": "Chandigarh",
+    "pollutants": {
+      "CO": 32.3,
+      "NH3": 14.0,
+      "NO2": 46.0,
+      "OZONE": 68.3,
+      "PM10": 34.0,
+      "PM2.5": 30.0,
+      "SO2": 9.5
+    }
+  },
+  {
+    "city": "Amravati",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 23.5,
+      "NH3": 5.0,
+      "NO2": 13.0,
+      "OZONE": 59.0,
+      "PM10": 59.5,
+      "PM2.5": 30.0,
+      "SO2": 10.5
+    }
+  },
+  {
+    "city": "Shivamogga",
+    "state": "Karnataka",
+    "pollutants": {
+      "CO": 22.0,
+      "NH3": 3.0,
+      "NO2": 25.0,
+      "OZONE": 33.0,
+      "PM10": 41.0,
+      "PM2.5": 29.0,
+      "SO2": 4.0
+    }
+  },
+  {
+    "city": "Gangtok",
+    "state": "Sikkim",
+    "pollutants": {
+      "CO": 5.0,
+      "NH3": 1.0,
+      "NO2": 8.0,
+      "OZONE": 27.0,
+      "PM10": 26.0,
+      "PM2.5": 29.0,
+      "SO2": 1.0
+    }
+  },
+  {
+    "city": "Pimpri-Chinchwad",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 25.4,
+      "NH3": 7.5,
+      "NO2": 14.9,
+      "OZONE": 40.6,
+      "PM10": 65.7,
+      "PM2.5": 28.5,
+      "SO2": 1.0
+    }
+  },
+  {
+    "city": "Korba",
+    "state": "Chhattisgarh",
+    "pollutants": {
+      "CO": 19.5,
+      "NH3": 1.0,
+      "NO2": 20.5,
+      "OZONE": 24.0,
+      "PM10": 37.0,
+      "PM2.5": 28.5,
+      "SO2": 6.5
+    }
+  },
+  {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 27.3,
+      "NH3": 5.9,
+      "NO2": 19.4,
+      "OZONE": 27.3,
+      "PM10": 60.5,
+      "PM2.5": 28.0,
+      "SO2": 7.9
+    }
+  },
+  {
+    "city": "Solapur",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 19.0,
+      "NH3": 9.5,
+      "NO2": 19.5,
+      "OZONE": 35.0,
+      "PM10": 50.5,
+      "PM2.5": 27.0,
+      "SO2": 3.0
+    }
+  },
+  {
+    "city": "Mira-Bhayandar",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 16.0,
+      "NH3": 4.0,
+      "NO2": 6.0,
+      "OZONE": 34.0,
+      "PM10": 38.0,
+      "PM2.5": 27.0,
+      "SO2": 8.0
+    }
+  },
+  {
+    "city": "Sivasagar",
+    "state": "Assam",
+    "pollutants": {
+      "CO": 15.0,
+      "NH3": 8.0,
+      "NO2": 11.0,
+      "OZONE": 73.0,
+      "PM10": 31.0,
+      "PM2.5": 26.0,
+      "SO2": 8.0
+    }
+  },
+  {
+    "city": "Dholpur",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 14.0,
+      "NH3": 11.0,
+      "NO2": 19.0,
+      "OZONE": 49.0,
+      "PM10": 34.0,
+      "PM2.5": 26.0,
+      "SO2": 5.0
+    }
+  },
+  {
+    "city": "Jhansi",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 7.0,
+      "NH3": 4.0,
+      "NO2": 6.0,
+      "OZONE": 10.0,
+      "PM10": 44.0,
+      "PM2.5": 25.0,
+      "SO2": 17.0
+    }
+  },
+  {
+    "city": "Barmer",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 21.0,
+      "NH3": 3.0,
+      "NO2": 9.0,
+      "OZONE": 39.0,
+      "PM10": 106.0,
+      "PM2.5": 25.0,
+      "SO2": 6.0
+    }
+  },
+  {
+    "city": "Ulhasnagar",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 15.5,
+      "NH3": 4.0,
+      "NO2": 17.5,
+      "OZONE": 38.0,
+      "PM10": 38.5,
+      "PM2.5": 24.0,
+      "SO2": 5.5
+    }
+  },
+  {
+    "city": "Puducherry",
+    "state": "Puducherry",
+    "pollutants": {
+      "CO": 14.0,
+      "NH3": 4.0,
+      "NO2": 13.0,
+      "OZONE": 50.0,
+      "PM10": 40.0,
+      "PM2.5": 24.0,
+      "SO2": 7.0
+    }
+  },
+  {
+    "city": "Kolhapur",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 18.0,
+      "NH3": 4.0,
+      "NO2": 18.0,
+      "OZONE": 16.0,
+      "PM10": 41.0,
+      "PM2.5": 24.0,
+      "SO2": 5.0
+    }
+  },
+  {
+    "city": "Vrindavan",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 17.0,
+      "NH3": 8.0,
+      "NO2": 27.0,
+      "OZONE": 15.0,
+      "PM10": 64.0,
+      "PM2.5": 23.0,
+      "SO2": 27.0
+    }
+  },
+  {
+    "city": "Nanded",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 23.0,
+      "NH3": 4.0,
+      "OZONE": 54.0,
+      "PM10": 39.0,
+      "PM2.5": 23.0,
+      "SO2": 8.0
+    }
+  },
+  {
+    "city": "Chamarajanagar",
+    "state": "Karnataka",
+    "pollutants": {
+      "CO": 19.0,
+      "NH3": 2.0,
+      "NO2": 22.0,
+      "OZONE": 29.0,
+      "PM10": 34.0,
+      "PM2.5": 23.0,
+      "SO2": 3.0
+    }
+  },
+  {
+    "city": "Bhilai",
+    "state": "Chhattisgarh",
+    "pollutants": {
+      "CO": 15.5,
+      "NH3": 3.0,
+      "NO2": 19.3,
+      "OZONE": 30.0,
+      "PM10": 35.5,
+      "PM2.5": 23.0,
+      "SO2": 13.7
+    }
+  },
+  {
+    "city": "Bharatpur",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 14.0,
+      "NH3": 10.0,
+      "NO2": 15.0,
+      "OZONE": 116.0,
+      "PM10": 62.0,
+      "PM2.5": 23.0,
+      "SO2": 5.0
+    }
+  },
+  {
+    "city": "Thiruvananthapuram",
+    "state": "Kerala",
+    "pollutants": {
+      "CO": 19.5,
+      "NO2": 6.0,
+      "OZONE": 22.5,
+      "PM10": 43.0,
+      "PM2.5": 21.5,
+      "SO2": 8.5
+    }
+  },
+  {
+    "city": "Srinagar",
+    "state": "Jammu_and_Kashmir",
+    "pollutants": {
+      "CO": 14.0,
+      "OZONE": 2.0,
+      "PM10": 33.0,
+      "PM2.5": 21.0,
+      "SO2": 3.0
+    }
+  },
+  {
+    "city": "Sagar",
+    "state": "Madhya Pradesh",
+    "pollutants": {
+      "CO": 20.0,
+      "NH3": 3.0,
+      "NO2": 12.0,
+      "OZONE": 44.0,
+      "PM10": 59.0,
+      "PM2.5": 21.0,
+      "SO2": 9.0
+    }
+  },
+  {
+    "city": "Koppal",
+    "state": "Karnataka",
+    "pollutants": {
+      "CO": 41.0,
+      "NH3": 2.0,
+      "NO2": 26.0,
+      "OZONE": 42.0,
+      "PM10": 25.0,
+      "PM2.5": 21.0,
+      "SO2": 44.0
+    }
+  },
+  {
+    "city": "Hingoli",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 12.0,
+      "NH3": 2.0,
+      "NO2": 12.0,
+      "OZONE": 108.0,
+      "PM10": 40.0,
+      "PM2.5": 21.0,
+      "SO2": 2.0
+    }
+  },
+  {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "pollutants": {
+      "CO": 33.3,
+      "NH3": 2.5,
+      "NO2": 26.2,
+      "OZONE": 26.5,
+      "PM10": 61.8,
+      "PM2.5": 21.0,
+      "SO2": 15.5
+    }
+  },
+  {
+    "city": "Siliguri",
+    "state": "West_Bengal",
+    "pollutants": {
+      "CO": 31.0,
+      "NH3": 9.0,
+      "NO2": 50.0,
+      "OZONE": 49.0,
+      "PM10": 33.0,
+      "PM2.5": 20.0,
+      "SO2": 13.0
+    }
+  },
+  {
+    "city": "Katihar",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 78.0,
+      "NH3": 1.0,
+      "NO2": 9.0,
+      "OZONE": 41.0,
+      "PM10": 21.0,
+      "PM2.5": 20.0,
+      "SO2": 21.0
+    }
+  },
+  {
+    "city": "Tirumala",
+    "state": "Andhra_Pradesh",
+    "pollutants": {
+      "CO": 26.0,
+      "NH3": 3.0,
+      "NO2": 52.0,
+      "OZONE": 25.0,
+      "PM10": 53.0,
+      "PM2.5": 19.0,
+      "SO2": 6.0
+    }
+  },
+  {
+    "city": "Perundurai",
+    "state": "TamilNadu",
+    "pollutants": {
+      "CO": 40.0,
+      "NH3": 1.0,
+      "NO2": 10.0,
+      "OZONE": 21.0,
+      "PM10": 70.0,
+      "PM2.5": 18.0,
+      "SO2": 15.0
+    }
+  },
+  {
+    "city": "Ramanagara",
+    "state": "Karnataka",
+    "pollutants": {
+      "CO": 26.0,
+      "OZONE": 32.0,
+      "PM10": 18.0,
+      "PM2.5": 16.0,
+      "SO2": 14.0
+    }
+  },
+  {
+    "city": "Madikeri",
+    "state": "Karnataka",
+    "pollutants": {
+      "CO": 13.0,
+      "OZONE": 3.0,
+      "PM10": 20.0,
+      "PM2.5": 16.0,
+      "SO2": 7.0
+    }
+  },
+  {
+    "city": "Mysuru",
+    "state": "Karnataka",
+    "pollutants": {
+      "CO": 19.0,
+      "NH3": 4.0,
+      "NO2": 17.0,
+      "OZONE": 41.0,
+      "PM10": 31.0,
+      "PM2.5": 15.0,
+      "SO2": 3.0
+    }
+  },
+  {
+    "city": "Kalaburagi",
+    "state": "Karnataka",
+    "pollutants": {
+      "CO": 48.5,
+      "NH3": 2.0,
+      "NO2": 12.0,
+      "OZONE": 18.0,
+      "PM10": 18.0,
+      "PM2.5": 14.0,
+      "SO2": 4.0
+    }
+  },
+  {
+    "city": "Chikkamagaluru",
+    "state": "Karnataka",
+    "pollutants": {
+      "CO": 26.0,
+      "NH3": 2.0,
+      "NO2": 22.0,
+      "OZONE": 17.0,
+      "PM10": 13.0,
+      "PM2.5": 14.0,
+      "SO2": 1.0
+    }
+  },
+  {
+    "city": "Beed",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 19.0,
+      "NH3": 3.0,
+      "NO2": 14.0,
+      "OZONE": 34.0,
+      "PM10": 64.0,
+      "PM2.5": 14.0,
+      "SO2": 2.0
+    }
+  },
+  {
+    "city": "Pampore",
+    "state": "Jammu_and_Kashmir",
+    "pollutants": {
+      "NO2": 14.0,
+      "PM10": 18.0,
+      "PM2.5": 12.0,
+      "SO2": 5.0
+    }
+  },
+  {
+    "city": "Dombivli",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 8.0,
+      "NH3": 2.0,
+      "NO2": 10.0,
+      "OZONE": 31.0,
+      "PM10": 34.0,
+      "PM2.5": 12.0,
+      "SO2": 10.0
+    }
+  },
+  {
+    "city": "Jorapokhar",
+    "state": "Jharkhand",
+    "pollutants": {
+      "CO": 39.0,
+      "NH3": 3.0,
+      "NO2": 8.0,
+      "OZONE": 8.0,
+      "PM10": 104.0,
+      "PM2.5": 10.0,
+      "SO2": 4.0
+    }
+  },
+  {
+    "city": "Ambernath",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 6.0,
+      "NH3": 4.0,
+      "NO2": 18.0,
+      "OZONE": 18.0,
+      "PM10": 30.0,
+      "PM2.5": 10.0
+    }
+  },
+  {
+    "city": "Aizawl",
+    "state": "Mizoram",
+    "pollutants": {
+      "CO": 3.0,
+      "NO2": 1.0,
+      "OZONE": 5.0,
+      "PM10": 42.0,
+      "PM2.5": 7.0,
+      "SO2": 15.0
+    }
+  },
+  {
+    "city": "Gadag",
+    "state": "Karnataka",
+    "pollutants": {
+      "CO": 14.0,
+      "NH3": 5.0,
+      "NO2": 1.0,
+      "OZONE": 23.0,
+      "PM10": 25.0,
+      "PM2.5": 5.0,
+      "SO2": 37.0
+    }
+  },
+  {
+    "city": "Tonk",
+    "state": "Rajasthan",
+    "pollutants": {
+      "CO": 12.0,
+      "OZONE": 71.0
+    }
+  },
+  {
+    "city": "Tirupati",
+    "state": "Andhra_Pradesh",
+    "pollutants": {
+      "CO": 23.0,
+      "OZONE": 39.0
+    }
+  },
+  {
+    "city": "Thoothukudi",
+    "state": "TamilNadu",
+    "pollutants": {
+      "CO": 26.0,
+      "OZONE": 31.0
+    }
+  },
+  {
+    "city": "Sonipat",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 40.0,
+      "NH3": 10.0,
+      "NO2": 31.0,
+      "OZONE": 50.0,
+      "SO2": 12.0
+    }
+  },
+  {
+    "city": "Siwan",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 75.0,
+      "OZONE": 8.0
+    }
+  },
+  {
+    "city": "Shillong",
+    "state": "Meghalaya",
+    "pollutants": {
+      "CO": 16.0,
+      "NO2": 25.0,
+      "OZONE": 18.0,
+      "SO2": 30.0
+    }
+  },
+  {
+    "city": "Sasaram",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 55.0,
+      "OZONE": 25.0
+    }
+  },
+  {
+    "city": "Sangli",
+    "state": "Maharashtra",
+    "pollutants": {
+      "CO": 34.0,
+      "OZONE": 29.0
+    }
+  },
+  {
+    "city": "Samastipur",
+    "state": "Bihar",
+    "pollutants": {
+      "OZONE": 10.0
+    }
+  },
+  {
+    "city": "Saharsa",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 36.0,
+      "OZONE": 26.0
+    }
+  },
+  {
+    "city": "Raebareli",
+    "state": "Uttar_Pradesh",
+    "pollutants": {
+      "CO": 62.0,
+      "OZONE": 146.0
+    }
+  },
+  {
+    "city": "Patiala",
+    "state": "Punjab",
+    "pollutants": {
+      "CO": 8.0,
+      "OZONE": 40.0
+    }
+  },
+  {
+    "city": "Naharlagun",
+    "state": "Arunachal_Pradesh",
+    "pollutants": {}
+  },
+  {
+    "city": "Motihari",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 14.0,
+      "NH3": 3.0,
+      "NO2": 3.0,
+      "OZONE": 34.0,
+      "SO2": 3.0
+    }
+  },
+  {
+    "city": "Milupara",
+    "state": "Chhattisgarh",
+    "pollutants": {
+      "CO": 21.0,
+      "OZONE": 136.0
+    }
+  },
+  {
+    "city": "Manguraha",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 28.0,
+      "NH3": 1.0,
+      "OZONE": 10.0
+    }
+  },
+  {
+    "city": "Mangalore",
+    "state": "Karnataka",
+    "pollutants": {
+      "NH3": 1.0,
+      "NO2": 5.0,
+      "OZONE": 37.0,
+      "PM10": 45.0
+    }
+  },
+  {
+    "city": "Kollam",
+    "state": "Kerala",
+    "pollutants": {
+      "CO": 16.0
+    }
+  },
+  {
+    "city": "Kadapa",
+    "state": "Andhra_Pradesh",
+    "pollutants": {
+      "CO": 22.0,
+      "OZONE": 42.0
+    }
+  },
+  {
+    "city": "Hisar",
+    "state": "Haryana",
+    "pollutants": {
+      "CO": 32.0
+    }
+  },
+  {
+    "city": "Dhanbad",
+    "state": "Jharkhand",
+    "pollutants": {
+      "CO": 10.0,
+      "NO2": 97.0,
+      "OZONE": 94.0,
+      "PM10": 238.0
+    }
+  },
+  {
+    "city": "Damoh",
+    "state": "Madhya Pradesh",
+    "pollutants": {
+      "CO": 16.0
+    }
+  },
+  {
+    "city": "Cuddalore",
+    "state": "TamilNadu",
+    "pollutants": {
+      "NH3": 6.0,
+      "OZONE": 2.0,
+      "PM10": 67.0
+    }
+  },
+  {
+    "city": "Chikkaballapur",
+    "state": "Karnataka",
+    "pollutants": {
+      "CO": 53.0,
+      "OZONE": 48.0
+    }
+  },
+  {
+    "city": "Bettiah",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 40.0,
+      "OZONE": 22.0,
+      "SO2": 18.0
+    }
+  },
+  {
+    "city": "Belgaum",
+    "state": "Karnataka",
+    "pollutants": {
+      "NH3": 5.0,
+      "NO2": 35.0,
+      "OZONE": 18.0,
+      "SO2": 52.0
+    }
+  },
+  {
+    "city": "Arrah",
+    "state": "Bihar",
+    "pollutants": {
+      "CO": 55.0,
+      "NH3": 2.0,
+      "NO2": 7.0,
+      "OZONE": 11.0,
+      "SO2": 5.0
+    }
+  }
+]

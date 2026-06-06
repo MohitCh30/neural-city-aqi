@@ -1,0 +1,973 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A city-level view of India's CPCB real-time air quality snapshot from 06-06-2026.">
+  <title>AirWatch India | City Air Quality Snapshot</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17342f;
+      --muted: #647872;
+      --paper: #f4f7f2;
+      --surface: #ffffff;
+      --line: #dbe4df;
+      --green: #16835c;
+      --good: #2f9e64;
+      --satisfactory: #94c85b;
+      --moderate: #e3bd3e;
+      --poor: #e47b35;
+      --very-poor: #d84b45;
+      --severe: #7f1d3b;
+      --unavailable: #909a97;
+      --shadow: 0 18px 50px rgba(38, 67, 58, 0.09);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-width: 720px;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 8% 0%, rgba(163, 205, 173, 0.23), transparent 31rem),
+        linear-gradient(180deg, #f8faf6 0%, var(--paper) 100%);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    button,
+    input,
+    select {
+      font: inherit;
+    }
+
+    .page-shell {
+      width: min(1440px, calc(100% - 64px));
+      margin: 0 auto;
+    }
+
+    .site-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 84px;
+      border-bottom: 1px solid rgba(23, 52, 47, 0.1);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 34px;
+      height: 34px;
+      place-items: center;
+      border-radius: 11px 11px 4px 11px;
+      color: white;
+      background: var(--green);
+      box-shadow: 0 7px 20px rgba(22, 131, 92, 0.24);
+    }
+
+    .brand-mark svg {
+      width: 19px;
+      height: 19px;
+    }
+
+    .snapshot-pill {
+      padding: 8px 12px;
+      border: 1px solid #d5e2d9;
+      border-radius: 999px;
+      color: #49615a;
+      background: rgba(255, 255, 255, 0.72);
+      font-size: 0.76rem;
+      font-weight: 750;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(360px, 0.75fr);
+      gap: 48px;
+      align-items: end;
+      padding: 72px 0 58px;
+    }
+
+    .eyebrow {
+      margin: 0 0 16px;
+      color: var(--green);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 820px;
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(3.4rem, 6vw, 6.3rem);
+      font-weight: 500;
+      letter-spacing: -0.055em;
+      line-height: 0.92;
+    }
+
+    .hero-copy {
+      max-width: 640px;
+      margin: 24px 0 0;
+      color: var(--muted);
+      font-size: 1.08rem;
+      line-height: 1.7;
+    }
+
+    .hero-stat {
+      position: relative;
+      overflow: hidden;
+      padding: 28px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 24px;
+      color: white;
+      background: var(--ink);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-stat::after {
+      position: absolute;
+      right: -45px;
+      bottom: -95px;
+      width: 220px;
+      height: 220px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      box-shadow: 0 0 0 32px rgba(255, 255, 255, 0.035), 0 0 0 64px rgba(255, 255, 255, 0.025);
+      content: "";
+    }
+
+    .stat-label {
+      color: #b6c9c2;
+      font-size: 0.78rem;
+      font-weight: 750;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+    }
+
+    .stat-value {
+      display: block;
+      margin: 15px 0 4px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 4.2rem;
+      line-height: 1;
+    }
+
+    .stat-caption {
+      position: relative;
+      z-index: 1;
+      margin: 0;
+      color: #d6e1dd;
+      line-height: 1.55;
+    }
+
+    .section-card {
+      margin-bottom: 30px;
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      background: rgba(255, 255, 255, 0.92);
+      box-shadow: var(--shadow);
+    }
+
+    .comparison-section {
+      padding: 32px;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 26px;
+    }
+
+    .section-heading h2 {
+      margin: 0 0 7px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2rem;
+      font-weight: 500;
+      letter-spacing: -0.035em;
+    }
+
+    .section-heading p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .comparison-grid {
+      display: grid;
+      grid-template-columns: minmax(260px, 0.76fr) minmax(0, 1.6fr);
+      gap: 30px;
+      align-items: stretch;
+    }
+
+    .city-controls {
+      display: grid;
+      gap: 14px;
+    }
+
+    .city-select-card {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: #fbfcfa;
+    }
+
+    .city-select-card.worse {
+      border-color: rgba(127, 29, 59, 0.42);
+      box-shadow: inset 4px 0 0 var(--severe);
+    }
+
+    .select-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+      color: var(--muted);
+      font-size: 0.77rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .worse-tag {
+      display: none;
+      padding: 4px 7px;
+      border-radius: 999px;
+      color: white;
+      background: var(--severe);
+      font-size: 0.64rem;
+      letter-spacing: 0.05em;
+    }
+
+    .worse .worse-tag {
+      display: inline-flex;
+    }
+
+    select,
+    .search-input {
+      width: 100%;
+      border: 1px solid #ccd9d2;
+      border-radius: 11px;
+      outline: none;
+      color: var(--ink);
+      background: white;
+      transition: border-color 150ms ease, box-shadow 150ms ease;
+    }
+
+    select {
+      padding: 11px 35px 11px 12px;
+      cursor: pointer;
+    }
+
+    select:focus,
+    .search-input:focus {
+      border-color: var(--green);
+      box-shadow: 0 0 0 3px rgba(22, 131, 92, 0.11);
+    }
+
+    .primary-reading {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 0.83rem;
+    }
+
+    .primary-reading strong {
+      color: var(--ink);
+      font-weight: 800;
+    }
+
+    .chart-panel {
+      position: relative;
+      min-height: 330px;
+      padding: 18px 18px 8px;
+      border-radius: 18px;
+      background: #fbfcfa;
+    }
+
+    .chart-panel canvas {
+      width: 100% !important;
+      height: 310px !important;
+    }
+
+    .table-section {
+      overflow: hidden;
+    }
+
+    .table-toolbar {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(290px, 0.45fr);
+      gap: 28px;
+      align-items: end;
+      padding: 30px 32px 24px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .table-toolbar h2 {
+      margin: 0 0 7px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2rem;
+      font-weight: 500;
+      letter-spacing: -0.035em;
+    }
+
+    .table-toolbar p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .search-wrap {
+      position: relative;
+    }
+
+    .search-wrap svg {
+      position: absolute;
+      top: 50%;
+      left: 14px;
+      width: 18px;
+      height: 18px;
+      color: var(--muted);
+      pointer-events: none;
+      transform: translateY(-50%);
+    }
+
+    .search-input {
+      padding: 12px 14px 12px 42px;
+    }
+
+    .table-scroll {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      min-width: 920px;
+      border-collapse: collapse;
+      font-variant-numeric: tabular-nums;
+    }
+
+    th {
+      padding: 14px 18px;
+      color: #6a7c76;
+      background: #f6f8f5;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-align: left;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    th:first-child,
+    td:first-child {
+      padding-left: 32px;
+    }
+
+    th:last-child,
+    td:last-child {
+      padding-right: 32px;
+    }
+
+    .sort-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 0;
+      border: 0;
+      color: inherit;
+      background: transparent;
+      font: inherit;
+      letter-spacing: inherit;
+      text-transform: inherit;
+      cursor: pointer;
+    }
+
+    .sort-button::after {
+      color: #9ba8a4;
+      content: "↕";
+      font-size: 0.85rem;
+    }
+
+    .sort-button.active::after {
+      color: var(--green);
+      content: attr(data-arrow);
+    }
+
+    tbody tr {
+      border-top: 1px solid #edf1ee;
+      box-shadow: inset 4px 0 0 var(--category-color, transparent);
+      transition: background 120ms ease, box-shadow 120ms ease;
+    }
+
+    tbody tr:hover {
+      background: color-mix(in srgb, var(--category-color, #f8faf7) 5%, #ffffff);
+    }
+
+    td {
+      padding: 15px 18px;
+      vertical-align: middle;
+    }
+
+    .rank {
+      width: 72px;
+      color: #8a9994;
+      font-size: 0.85rem;
+      font-weight: 750;
+    }
+
+    .city-name {
+      display: block;
+      font-weight: 800;
+    }
+
+    .state-name {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .reading {
+      font-weight: 850;
+    }
+
+    .reading-unit {
+      margin-left: 4px;
+      color: #87958f;
+      font-size: 0.68rem;
+      font-weight: 650;
+    }
+
+    .status-badge,
+    .missing-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 9px;
+      border-radius: 999px;
+      color: #364c46;
+      background: #f0f3f1;
+      font-size: 0.78rem;
+      font-weight: 750;
+      white-space: nowrap;
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      flex: 0 0 auto;
+      border-radius: 50%;
+      background: var(--category-color);
+      box-shadow: 0 0 0 3px color-mix(in srgb, var(--category-color) 18%, transparent);
+    }
+
+    .missing-label {
+      color: #66736f;
+      background: #e9edeb;
+    }
+
+    .primary {
+      font-weight: 750;
+    }
+
+    .primary-value {
+      color: var(--muted);
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .empty-state,
+    .loading-state {
+      padding: 52px 32px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .table-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 16px 32px 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 30px 0 44px;
+      color: var(--muted);
+      font-size: 0.82rem;
+      line-height: 1.6;
+    }
+
+    footer strong {
+      color: var(--ink);
+    }
+
+    @media (max-width: 1050px) {
+      .page-shell {
+        width: min(100% - 40px, 1200px);
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-stat {
+        max-width: 520px;
+      }
+
+      .comparison-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .city-controls {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M4 16.5C8.5 16.5 7 7 13 7c4.2 0 3.5 5.5 7 5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M4 20c5 0 5-7 9-7 3.4 0 3.5 3 7 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+          </svg>
+        </span>
+        AirWatch India
+      </div>
+      <span class="snapshot-pill">Snapshot · 06 Jun 2026</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">CPCB city air quality monitor</p>
+          <h1>See what the air is saying.</h1>
+          <p class="hero-copy">
+            A clear city-by-city view of India's latest pollutant readings. Search the national snapshot,
+            compare two cities, and see where PM2.5 pressure is highest.
+          </p>
+        </div>
+        <aside class="hero-stat" aria-live="polite">
+          <span class="stat-label">Cities with PM2.5 readings</span>
+          <strong class="stat-value" id="pm-city-count">—</strong>
+          <p class="stat-caption" id="highest-city">Loading the 06-06-2026 CPCB snapshot…</p>
+        </aside>
+      </section>
+
+      <section class="section-card comparison-section" aria-labelledby="compare-title">
+        <div class="section-heading">
+          <div>
+            <h2 id="compare-title">Compare city readings</h2>
+            <p>Average pollutant readings in µg/m³. The city with higher PM2.5 is emphasized.</p>
+          </div>
+        </div>
+        <div class="comparison-grid">
+          <div class="city-controls">
+            <article class="city-select-card" id="city-card-a">
+              <label class="select-label" for="city-a">
+                City A
+                <span class="worse-tag">Higher PM2.5</span>
+              </label>
+              <select id="city-a" aria-label="Select first city"></select>
+              <div class="primary-reading">
+                <span>Primary pollutant</span>
+                <strong id="primary-a">—</strong>
+              </div>
+            </article>
+            <article class="city-select-card" id="city-card-b">
+              <label class="select-label" for="city-b">
+                City B
+                <span class="worse-tag">Higher PM2.5</span>
+              </label>
+              <select id="city-b" aria-label="Select second city"></select>
+              <div class="primary-reading">
+                <span>Primary pollutant</span>
+                <strong id="primary-b">—</strong>
+              </div>
+            </article>
+          </div>
+          <div class="chart-panel">
+            <canvas id="comparison-chart" role="img" aria-label="Bar chart comparing pollutant readings for two selected cities"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-card table-section" aria-labelledby="ranking-title">
+        <div class="table-toolbar">
+          <div>
+            <h2 id="ranking-title">National city ranking</h2>
+            <p>Ranked by PM2.5 from worst to best. Select a column heading to re-sort.</p>
+          </div>
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8"/>
+              <path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <input class="search-input" id="city-search" type="search" placeholder="Search by city name…" autocomplete="off">
+          </div>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Rank</th>
+                <th scope="col"><button class="sort-button" data-sort="city">City</button></th>
+                <th scope="col"><button class="sort-button" data-sort="state">State</button></th>
+                <th scope="col"><button class="sort-button active" data-sort="pm25" data-arrow="↓">PM2.5</button></th>
+                <th scope="col"><button class="sort-button" data-sort="category">Air quality band</button></th>
+                <th scope="col"><button class="sort-button" data-sort="primary">Primary pollutant</button></th>
+              </tr>
+            </thead>
+            <tbody id="city-table-body">
+              <tr><td class="loading-state" colspan="6">Loading city readings…</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-meta">
+          <span id="result-count">Loading cities…</span>
+          <span>Missing readings are excluded from averages.</span>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span><strong>Source:</strong> CPCB Real-Time City Air Quality Data, data.gov.in</span>
+      <span><strong>Snapshot:</strong> 06-06-2026</span>
+    </footer>
+  </div>
+
+  <script>
+    const POLLUTANTS = ["PM2.5", "PM10", "NO2", "SO2"];
+    const CATEGORY_ORDER = {
+      "Good": 0,
+      "Satisfactory": 1,
+      "Moderate": 2,
+      "Poor": 3,
+      "Very Poor": 4,
+      "Severe": 5,
+      "Data unavailable": 6
+    };
+
+    const state = {
+      cities: [],
+      query: "",
+      sortKey: "pm25",
+      sortDirection: "desc",
+      chart: null
+    };
+
+    const elements = {
+      tableBody: document.querySelector("#city-table-body"),
+      resultCount: document.querySelector("#result-count"),
+      search: document.querySelector("#city-search"),
+      cityA: document.querySelector("#city-a"),
+      cityB: document.querySelector("#city-b"),
+      primaryA: document.querySelector("#primary-a"),
+      primaryB: document.querySelector("#primary-b"),
+      cardA: document.querySelector("#city-card-a"),
+      cardB: document.querySelector("#city-card-b"),
+      pmCityCount: document.querySelector("#pm-city-count"),
+      highestCity: document.querySelector("#highest-city")
+    };
+
+    function getCategory(value) {
+      if (!Number.isFinite(value)) return { label: "Data unavailable", color: "#909a97" };
+      if (value <= 30) return { label: "Good", color: "#2f9e64" };
+      if (value <= 60) return { label: "Satisfactory", color: "#94c85b" };
+      if (value <= 90) return { label: "Moderate", color: "#e3bd3e" };
+      if (value <= 120) return { label: "Poor", color: "#e47b35" };
+      if (value <= 250) return { label: "Very Poor", color: "#d84b45" };
+      return { label: "Severe", color: "#7f1d3b" };
+    }
+
+    function getPrimaryPollutant(city) {
+      const readings = Object.entries(city.pollutants)
+        .filter(([, value]) => Number.isFinite(value))
+        .sort((a, b) => b[1] - a[1]);
+      return readings.length ? { name: readings[0][0], value: readings[0][1] } : null;
+    }
+
+    function formatReading(value) {
+      return Number.isFinite(value) ? value.toFixed(1) : null;
+    }
+
+    function compareNullable(a, b, direction) {
+      const aMissing = a === null || a === undefined || Number.isNaN(a);
+      const bMissing = b === null || b === undefined || Number.isNaN(b);
+      if (aMissing && bMissing) return 0;
+      if (aMissing) return 1;
+      if (bMissing) return -1;
+      const result = typeof a === "string" ? a.localeCompare(b) : a - b;
+      return direction === "asc" ? result : -result;
+    }
+
+    function getSortValue(city, key) {
+      const primary = getPrimaryPollutant(city);
+      if (key === "city") return city.city;
+      if (key === "state") return city.state;
+      if (key === "category") return CATEGORY_ORDER[getCategory(city.pollutants["PM2.5"]).label];
+      if (key === "primary") return primary ? primary.name : null;
+      return city.pollutants["PM2.5"] ?? null;
+    }
+
+    function getVisibleCities() {
+      const query = state.query.trim().toLocaleLowerCase();
+      return state.cities
+        .filter((city) => city.city.toLocaleLowerCase().includes(query))
+        .sort((a, b) => {
+          const result = compareNullable(
+            getSortValue(a, state.sortKey),
+            getSortValue(b, state.sortKey),
+            state.sortDirection
+          );
+          return result || a.city.localeCompare(b.city);
+        });
+    }
+
+    function renderTable() {
+      const cities = getVisibleCities();
+      elements.resultCount.textContent = `${cities.length} of ${state.cities.length} cities shown`;
+
+      if (!cities.length) {
+        elements.tableBody.innerHTML = `
+          <tr><td class="empty-state" colspan="6">No cities match “${escapeHtml(state.query)}”.</td></tr>
+        `;
+        return;
+      }
+
+      elements.tableBody.innerHTML = cities.map((city, index) => {
+        const pm25 = city.pollutants["PM2.5"];
+        const category = getCategory(pm25);
+        const primary = getPrimaryPollutant(city);
+        const pmCell = Number.isFinite(pm25)
+          ? `<span class="reading">${formatReading(pm25)}</span><span class="reading-unit">µg/m³</span>`
+          : `<span class="missing-label">Data unavailable</span>`;
+        const primaryCell = primary
+          ? `<span class="primary">${escapeHtml(primary.name)}</span> <span class="primary-value">${formatReading(primary.value)} µg/m³</span>`
+          : `<span class="missing-label">Data unavailable</span>`;
+
+        return `
+          <tr style="--category-color: ${category.color}">
+            <td class="rank">${String(index + 1).padStart(2, "0")}</td>
+            <td><span class="city-name">${escapeHtml(city.city)}</span></td>
+            <td><span class="state-name">${escapeHtml(city.state)}</span></td>
+            <td>${pmCell}</td>
+            <td>
+              <span class="status-badge" style="--category-color: ${category.color}">
+                <span class="status-dot" aria-hidden="true"></span>
+                ${category.label}
+              </span>
+            </td>
+            <td>${primaryCell}</td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function escapeHtml(value) {
+      return String(value).replace(/[&<>"']/g, (character) => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#039;"
+      })[character]);
+    }
+
+    function populateCitySelects() {
+      const options = [...state.cities]
+        .sort((a, b) => a.city.localeCompare(b.city))
+        .map((city) => `<option value="${escapeHtml(city.city)}">${escapeHtml(city.city)}, ${escapeHtml(city.state)}</option>`)
+        .join("");
+      elements.cityA.innerHTML = options;
+      elements.cityB.innerHTML = options;
+      elements.cityA.value = state.cities.some((city) => city.city === "Ballabgarh") ? "Ballabgarh" : state.cities[0].city;
+      elements.cityB.value = state.cities.some((city) => city.city === "Faridabad") ? "Faridabad" : state.cities[1].city;
+    }
+
+    function updateComparison() {
+      const cityA = state.cities.find((city) => city.city === elements.cityA.value);
+      const cityB = state.cities.find((city) => city.city === elements.cityB.value);
+      if (!cityA || !cityB) return;
+
+      const primaryA = getPrimaryPollutant(cityA);
+      const primaryB = getPrimaryPollutant(cityB);
+      elements.primaryA.textContent = primaryA ? `${primaryA.name} · ${formatReading(primaryA.value)}` : "Data unavailable";
+      elements.primaryB.textContent = primaryB ? `${primaryB.name} · ${formatReading(primaryB.value)}` : "Data unavailable";
+
+      const pmA = cityA.pollutants["PM2.5"];
+      const pmB = cityB.pollutants["PM2.5"];
+      elements.cardA.classList.toggle("worse", Number.isFinite(pmA) && (!Number.isFinite(pmB) || pmA > pmB));
+      elements.cardB.classList.toggle("worse", Number.isFinite(pmB) && (!Number.isFinite(pmA) || pmB > pmA));
+
+      const colorA = elements.cardA.classList.contains("worse") ? "#7f1d3b" : "#2f826c";
+      const colorB = elements.cardB.classList.contains("worse") ? "#7f1d3b" : "#87ad98";
+
+      if (state.chart) state.chart.destroy();
+      state.chart = new Chart(document.querySelector("#comparison-chart"), {
+        type: "bar",
+        data: {
+          labels: POLLUTANTS,
+          datasets: [
+            {
+              label: cityA.city,
+              data: POLLUTANTS.map((pollutant) => cityA.pollutants[pollutant] ?? null),
+              backgroundColor: colorA,
+              borderRadius: 6,
+              borderSkipped: false
+            },
+            {
+              label: cityB.city,
+              data: POLLUTANTS.map((pollutant) => cityB.pollutants[pollutant] ?? null),
+              backgroundColor: colorB,
+              borderRadius: 6,
+              borderSkipped: false
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: { mode: "index", intersect: false },
+          plugins: {
+            legend: {
+              position: "top",
+              align: "end",
+              labels: {
+                usePointStyle: true,
+                pointStyle: "rectRounded",
+                boxWidth: 10,
+                boxHeight: 10,
+                color: "#52665f",
+                font: { weight: 700 }
+              }
+            },
+            tooltip: {
+              callbacks: {
+                label(context) {
+                  return context.raw === null
+                    ? `${context.dataset.label}: Data unavailable`
+                    : `${context.dataset.label}: ${Number(context.raw).toFixed(1)} µg/m³`;
+                }
+              }
+            }
+          },
+          scales: {
+            x: {
+              grid: { display: false },
+              border: { display: false },
+              ticks: { color: "#52665f", font: { weight: 750 } }
+            },
+            y: {
+              beginAtZero: true,
+              border: { display: false },
+              grid: { color: "#e4eae6" },
+              ticks: { color: "#72837d" },
+              title: {
+                display: true,
+                text: "Average reading (µg/m³)",
+                color: "#72837d",
+                font: { weight: 650 }
+              }
+            }
+          }
+        }
+      });
+    }
+
+    function updateSortButtons() {
+      document.querySelectorAll(".sort-button").forEach((button) => {
+        const active = button.dataset.sort === state.sortKey;
+        button.classList.toggle("active", active);
+        button.dataset.arrow = active && state.sortDirection === "asc" ? "↑" : "↓";
+        button.setAttribute("aria-sort", active ? (state.sortDirection === "asc" ? "ascending" : "descending") : "none");
+      });
+    }
+
+    function bindEvents() {
+      elements.search.addEventListener("input", (event) => {
+        state.query = event.target.value;
+        renderTable();
+      });
+
+      document.querySelectorAll(".sort-button").forEach((button) => {
+        button.addEventListener("click", () => {
+          const key = button.dataset.sort;
+          if (state.sortKey === key) {
+            state.sortDirection = state.sortDirection === "asc" ? "desc" : "asc";
+          } else {
+            state.sortKey = key;
+            state.sortDirection = key === "pm25" ? "desc" : "asc";
+          }
+          updateSortButtons();
+          renderTable();
+        });
+      });
+
+      elements.cityA.addEventListener("change", updateComparison);
+      elements.cityB.addEventListener("change", updateComparison);
+    }
+
+    async function initialize() {
+      try {
+        const response = await fetch("./src/data/cpcb-processed.json");
+        if (!response.ok) throw new Error(`Data request failed with ${response.status}`);
+        state.cities = await response.json();
+
+        const citiesWithPm25 = state.cities.filter((city) => Number.isFinite(city.pollutants["PM2.5"]));
+        const highest = [...citiesWithPm25].sort((a, b) => b.pollutants["PM2.5"] - a.pollutants["PM2.5"])[0];
+        elements.pmCityCount.textContent = citiesWithPm25.length;
+        elements.highestCity.textContent = highest
+          ? `${highest.city} records the highest city average at ${formatReading(highest.pollutants["PM2.5"])} µg/m³.`
+          : "No PM2.5 readings are available in this snapshot.";
+
+        populateCitySelects();
+        bindEvents();
+        renderTable();
+        updateComparison();
+      } catch (error) {
+        console.error(error);
+        elements.tableBody.innerHTML = `
+          <tr><td class="empty-state" colspan="6">The CPCB snapshot could not be loaded.</td></tr>
+        `;
+        elements.resultCount.textContent = "Data unavailable";
+        elements.pmCityCount.textContent = "—";
+        elements.highestCity.textContent = "The city snapshot is currently unavailable.";
+      }
+    }
+
+    initialize();
+  </script>
+</body>
+</html>
